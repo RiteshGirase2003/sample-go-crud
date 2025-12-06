@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+database:
+  host: localhost
+  port: "5432"
+  dbname: go_crud
+  sslmode: disable
+  DB_USERNAME: postgres
+  DB_PASSWORD: "root"
